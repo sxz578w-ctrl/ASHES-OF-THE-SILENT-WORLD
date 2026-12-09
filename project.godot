@@ -1,0 +1,24 @@
+config_version=5
+
+[application]
+config/name="ASHES OF THE SILENT WORLD"
+config/description="Native Godot 4 mobile-first 3D survival exploration game."
+run/main_scene="res://scenes/main.tscn"
+config/features=PackedStringArray("4.7", "GL Compatibility")
+
+[display]
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/size/window_width_override=1280
+window/size/window_height_override=720
+window/handheld/orientation=0
+window/stretch/mode="canvas_items"
+
+[physics]
+3d/default_gravity=19.0
+3d/physics_engine="Jolt Physics"
+
+[rendering]
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+environment/defaults/default_clear_color=Color(0.0196, 0.0235, 0.0274, 1)
